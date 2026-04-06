@@ -1,0 +1,22 @@
+Alok Singh
+Full Stack Developer
+
+Contact
+Phone: (+91) 9719144084
+Email: aloksingh.asa77@gmail.com
+Address: Greater Noida, Uttar Pradesh
+
+Education
+Bachelor of Computer Science and Engineering
+Chandigarh University, Punjab
+2020 - 2024
+
+Experience
+Internship
+Gained practical experience in frontend and backend development using ReactJS and Java.
+Built responsive user interfaces with React and implemented backend logic, data handling and CRUD operations using Java and JDBC.
+
+Projects
+1. Tourism Management System
+2. Employee Management System
+3. Diabetes Detector
